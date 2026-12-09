@@ -1,0 +1,60 @@
+{
+  "rows_by_disposition": [
+    {
+      "pickup_month": 1,
+      "disposition": "kept",
+      "count": 2963736
+    },
+    {
+      "pickup_month": 1,
+      "disposition": "nonpositive_duration",
+      "count": 870
+    },
+    {
+      "pickup_month": 1,
+      "disposition": "pickup_outside_source_month",
+      "count": 18
+    },
+    {
+      "pickup_month": 2,
+      "disposition": "kept",
+      "count": 3006708
+    },
+    {
+      "pickup_month": 2,
+      "disposition": "nonpositive_duration",
+      "count": 803
+    },
+    {
+      "pickup_month": 2,
+      "disposition": "pickup_outside_source_month",
+      "count": 15
+    },
+    {
+      "pickup_month": 3,
+      "disposition": "kept",
+      "count": 3581477
+    },
+    {
+      "pickup_month": 3,
+      "disposition": "nonpositive_duration",
+      "count": 1128
+    },
+    {
+      "pickup_month": 3,
+      "disposition": "pickup_outside_source_month",
+      "count": 23
+    }
+  ],
+  "flags": {
+    "kept": 9551921,
+    "unmatched_pickup_zone": 0,
+    "unmatched_dropoff_zone": 0,
+    "distance_excluded_from_metric": 213307,
+    "fare_excluded_from_metric": 136554,
+    "duration_over_180_minutes": 6102,
+    "missing_passengers": 751524,
+    "zero_passengers": 105702
+  },
+  "readback_rows": 9551921
+}

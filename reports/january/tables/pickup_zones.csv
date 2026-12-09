@@ -1,0 +1,261 @@
+location_id,trips,LocationID,zone
+132,145185,132,JFK Airport
+161,143445,161,Midtown Center
+237,142681,237,Upper East Side South
+236,136432,236,Upper East Side North
+162,106693,162,Midtown East
+230,106294,230,Times Sq/Theatre District
+186,104505,186,Penn Station/Madison Sq West
+142,104064,142,Lincoln Square East
+138,89508,138,LaGuardia Airport
+239,88458,239,Upper West Side South
+163,85670,163,Midtown North
+170,83051,170,Murray Hill
+68,77667,68,East Chelsea
+48,76459,48,Clinton East
+234,76146,234,Union Sq
+141,73936,141,Lenox Hill West
+249,66217,249,West Village
+140,66047,140,Lenox Hill East
+79,65922,79,East Village
+164,64895,164,Midtown South
+238,64215,238,Upper West Side North
+263,59789,263,Yorkville West
+107,59351,107,Gramercy
+229,55207,229,Sutton Place/Turtle Bay North
+246,50546,246,West Chelsea/Hudson Yards
+43,48271,43,Central Park
+100,48081,100,Garment District
+90,46490,90,Flatiron
+262,42785,262,Yorkville East
+113,40521,113,Greenwich Village North
+114,40335,114,Greenwich Village South
+231,37038,231,TriBeCa/Civic Center
+143,35556,143,Lincoln Square West
+233,33584,233,UN/Turtle Bay South
+137,32974,137,Kips Bay
+148,27959,148,Lower East Side
+144,25614,144,Little Italy/NoLiTa
+151,24374,151,Manhattan Valley
+158,23713,158,Meatpacking/West Village West
+211,20194,211,SoHo
+75,18246,75,East Harlem South
+50,16256,50,Clinton West
+13,15873,13,Battery Park City
+166,13800,166,Morningside Heights
+125,13702,125,Hudson Sq
+261,12884,261,World Trade Center
+70,12283,70,East Elmhurst
+87,12099,87,Financial District North
+264,10268,264,N/A
+24,7849,24,Bloomingdale
+88,7007,88,Financial District South
+41,6825,41,Central Harlem
+74,6144,74,East Harlem North
+209,4480,209,Seaport
+45,3823,45,Chinatown
+232,3735,232,Two Bridges/Seward Park
+224,3703,224,Stuy Town/Peter Cooper Village
+4,3566,4,Alphabet City
+42,3152,42,Central Harlem North
+145,2753,145,Long Island City/Hunters Point
+226,2596,226,Sunnyside
+116,2196,116,Hamilton Heights
+193,2180,193,Queensbridge/Ravenswood
+152,1960,152,Manhattanville
+244,1892,244,Washington Heights South
+7,1811,7,Astoria
+265,1597,265,Outside of NYC
+146,1491,146,Long Island City/Queens Plaza
+65,1392,65,Downtown Brooklyn/MetroTech
+33,1257,33,Brooklyn Heights
+97,1133,97,Fort Greene
+255,1109,255,Williamsburg (North Side)
+25,1051,25,Boerum Hill
+61,1045,61,Crown Heights North
+10,998,10,Baisley Park
+181,981,181,Park Slope
+76,938,76,East New York
+129,913,129,Jackson Heights
+256,911,256,Williamsburg (South Side)
+12,874,12,Battery Park
+260,813,260,Woodside
+130,754,130,Jamaica
+216,732,216,South Ozone Park
+188,720,188,Prospect-Lefferts Gardens
+66,704,66,DUMBO/Vinegar Hill
+223,677,223,Steinway
+80,676,80,East Williamsburg
+39,673,39,Canarsie
+168,662,168,Mott Haven/Port Morris
+112,661,112,Greenpoint
+179,639,179,Old Astoria
+89,595,89,Flatbush/Ditmas Park
+215,595,215,South Jamaica
+225,582,225,Stuyvesant Heights
+37,563,37,Bushwick South
+35,544,35,Brownsville
+95,543,95,Forest Hills
+52,530,52,Cobble Hill
+82,530,82,Elmhurst
+17,516,17,Bedford
+93,510,93,Flushing Meadows-Corona Park
+49,504,49,Clinton Hill
+243,495,243,Washington Heights North
+197,488,197,Richmond Hill
+91,461,91,Flatlands
+72,458,72,East Flatbush/Remsen Village
+219,446,219,Springfield Gardens South
+28,438,28,Briarwood/Jamaica Hills
+51,408,51,Co-Op City
+14,403,14,Bay Ridge
+71,401,71,East Flatbush/Farragut
+62,383,62,Crown Heights South
+40,356,40,Carroll Gardens
+177,354,177,Ocean Hill
+189,344,189,Prospect Heights
+205,342,205,Saint Albans
+69,340,69,East Concourse/Concourse Village
+218,337,218,Springfield Gardens North
+195,328,195,Red Hook
+247,326,247,West Concourse
+36,320,36,Bushwick North
+134,303,134,Kew Gardens
+213,300,213,Soundview/Castle Hill
+55,296,55,Coney Island
+1,295,1,Newark Airport
+157,290,157,Maspeth
+159,289,159,Melrose South
+167,289,167,Morrisania/Melrose
+86,275,86,Far Rockaway
+56,269,56,Corona
+127,261,127,Inwood
+235,261,235,University Heights/Morris Heights
+191,258,191,Queens Village
+165,255,165,Midwood
+222,255,222,Starrett City
+92,250,92,Flushing
+117,248,117,Hammels/Arverne
+77,244,77,East New York/Pennsylvania Avenue
+26,237,26,Borough Park
+196,236,196,Rego Park
+182,232,182,Parkchester
+254,231,254,Williamsbridge/Olinville
+155,226,155,Marine Park/Mill Basin
+207,213,207,Saint Michaels Cemetery/Woodside
+210,211,210,Sheepshead Bay
+228,211,228,Sunset Park West
+198,209,198,Ridgewood
+169,208,169,Mount Hope
+203,203,203,Rosedale
+85,197,85,Erasmus
+78,195,78,East Tremont
+242,194,242,Van Nest/Morris Park
+63,190,63,Cypress Hills
+18,187,18,Bedford Park
+121,187,121,Hillcrest/Pomonok
+258,185,258,Woodhaven
+83,182,83,Elmhurst/Maspeth
+47,173,47,Claremont/Bathgate
+119,173,119,Highbridge
+131,172,131,Jamaica Estates
+202,167,202,Roosevelt Island
+241,164,241,Van Cortlandt Village
+29,162,29,Brighton Beach
+139,162,139,Laurelton
+106,161,106,Gowanus
+217,160,217,South Williamsburg
+22,153,22,Bensonhurst West
+123,153,123,Homecrest
+220,153,220,Spuyten Duyvil/Kingsbridge
+135,151,135,Kew Gardens Hills
+21,145,21,Bensonhurst East
+38,143,38,Cambria Heights
+174,142,174,Norwood
+248,142,248,West Farms/Bronx River
+136,137,136,Kingsbridge Heights
+32,132,32,Bronxdale
+124,132,124,Howard Beach
+20,130,20,Belmont
+81,127,81,Eastchester
+133,127,133,Kensington
+149,126,149,Madison
+185,125,185,Pelham Parkway
+212,123,212,Soundview/Bruckner
+60,119,60,Crotona Park East
+108,119,108,Gravesend
+259,119,259,Woodlawn/Wakefield
+208,118,208,Schuylerville/Edgewater Park
+250,110,250,Westchester Village/Unionport
+3,105,3,Allerton/Pelham Gardens
+126,105,126,Hunts Point
+147,105,147,Longwood
+180,105,180,Ozone Park
+67,103,67,Dyker Heights
+227,102,227,Sunset Park East
+194,98,194,Randalls Island
+200,98,200,Riverdale/North Riverdale/Fieldston
+160,97,160,Middle Village
+94,91,94,Fordham South
+19,82,19,Bellerose
+150,82,150,Manhattan Beach
+173,82,173,North Corona
+16,80,16,Bayside
+201,80,201,Rockaway Park
+122,79,122,Hollis
+171,79,171,Murray Hill-Queens
+257,78,257,Windsor Terrace
+98,76,98,Fresh Meadows
+102,75,102,Glendale
+252,71,252,Whitestone
+192,65,192,Queensboro Hill
+34,62,34,Brooklyn Navy Yard
+54,62,54,Columbia Street
+178,60,178,Ocean Parkway South
+11,58,11,Bath Beach
+154,58,154,Marine Park/Floyd Bennett Field
+9,57,9,Auburndale
+101,56,101,Glen Oaks
+175,56,175,Oakland Gardens
+190,53,190,Prospect Park
+64,49,64,Douglaston
+153,49,153,Marble Hill
+53,48,53,College Point
+183,47,183,Pelham Bay
+73,43,73,East Flushing
+15,38,15,Bay Terrace/Fort Totten
+128,22,128,Inwood Hill Park
+6,21,6,Arrochar/Fort Wadsworth
+240,18,240,Van Cortlandt Park
+120,15,120,Highbridge Park
+253,14,253,Willets Point
+96,12,96,Forest Park/Highland Park
+8,11,8,Astoria Park
+57,10,57,Corona
+118,9,118,Heartland Village/Todt Hill
+31,7,31,Bronx Park
+46,7,46,City Island
+27,6,27,Breezy Point/Fort Tilden/Riis Beach
+58,6,58,Country Club
+206,6,206,Saint George/New Brighton
+251,5,251,Westerleigh
+23,4,23,Bloomfield/Emerson Hill
+156,4,156,Mariners Harbor
+214,4,214,South Beach/Dongan Hills
+221,4,221,Stapleton
+2,3,2,Jamaica Bay
+30,3,30,Broad Channel
+59,2,59,Crotona Park
+84,2,84,Eltingville/Annadale/Prince's Bay
+115,2,115,Grymes Hill/Clifton
+172,2,172,New Dorp/Midland Beach
+176,2,176,Oakwood
+184,2,184,Pelham Bay Park
+187,2,187,Port Richmond
+199,2,199,Rikers Island
+245,2,245,West Brighton
+44,1,44,Charleston/Tottenville
+105,1,105,Governor's Island/Ellis Island/Liberty Island
+109,1,109,Great Kills
+111,1,111,Green-Wood Cemetery
+204,1,204,Rossville/Woodrow

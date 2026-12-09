@@ -1,0 +1,13 @@
+{
+  "engine": "Pandas",
+  "period": "January 2024",
+  "rows": 2963736,
+  "peak_weekday_0_monday": 3,
+  "peak_hour": 18,
+  "peak_trips_per_observed_date": 8471.0,
+  "overall_median_fare_usd": 12.8,
+  "median_wall_clock_duration_min": 11.633333333333333,
+  "distance_fare_pearson": 0.018298083807920036,
+  "distance_fare_pearson_1_to_under_20_miles": 0.9568588188859694,
+  "zones_lookup_used": true
+}

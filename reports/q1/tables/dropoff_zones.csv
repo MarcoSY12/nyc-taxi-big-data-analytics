@@ -1,0 +1,262 @@
+location_id,borough,zone,trips
+236,Manhattan,Upper East Side North,432704
+237,Manhattan,Upper East Side South,399451
+161,Manhattan,Midtown Center,356065
+230,Manhattan,Times Sq/Theatre District,291749
+170,Manhattan,Murray Hill,283304
+239,Manhattan,Upper West Side South,278386
+142,Manhattan,Lincoln Square East,274360
+162,Manhattan,Midtown East,270593
+141,Manhattan,Lenox Hill West,260457
+68,Manhattan,East Chelsea,245174
+163,Manhattan,Midtown North,235072
+48,Manhattan,Clinton East,234372
+234,Manhattan,Union Sq,226951
+238,Manhattan,Upper West Side North,222220
+186,Manhattan,Penn Station/Madison Sq West,207946
+79,Manhattan,East Village,206647
+263,Manhattan,Yorkville West,204102
+229,Manhattan,Sutton Place/Turtle Bay North,203290
+164,Manhattan,Midtown South,200828
+140,Manhattan,Lenox Hill East,199819
+107,Manhattan,Gramercy,192679
+246,Manhattan,West Chelsea/Hudson Yards,184724
+249,Manhattan,West Village,172222
+231,Manhattan,TriBeCa/Civic Center,150220
+143,Manhattan,Lincoln Square West,148632
+262,Manhattan,Yorkville East,148379
+233,Manhattan,UN/Turtle Bay South,147769
+90,Manhattan,Flatiron,144563
+113,Manhattan,Greenwich Village North,127791
+137,Manhattan,Kips Bay,126646
+100,Manhattan,Garment District,125127
+75,Manhattan,East Harlem South,113472
+43,Manhattan,Central Park,105923
+138,Queens,LaGuardia Airport,105333
+148,Manhattan,Lower East Side,100141
+50,Manhattan,Clinton West,99169
+132,Queens,JFK Airport,98999
+114,Manhattan,Greenwich Village South,96833
+158,Manhattan,Meatpacking/West Village West,92325
+144,Manhattan,Little Italy/NoLiTa,89549
+151,Manhattan,Manhattan Valley,87838
+211,Manhattan,SoHo,78042
+87,Manhattan,Financial District North,71079
+166,Manhattan,Morningside Heights,70449
+13,Manhattan,Battery Park City,67349
+74,Manhattan,East Harlem North,63094
+41,Manhattan,Central Harlem,56919
+125,Manhattan,Hudson Sq,48904
+232,Manhattan,Two Bridges/Seward Park,46761
+264,Unknown,N/A,46293
+261,Manhattan,World Trade Center,44223
+4,Manhattan,Alphabet City,39887
+224,Manhattan,Stuy Town/Peter Cooper Village,39641
+42,Manhattan,Central Harlem North,39105
+265,N/A,Outside of NYC,36375
+88,Manhattan,Financial District South,33845
+24,Manhattan,Bloomingdale,32177
+244,Manhattan,Washington Heights South,30218
+209,Manhattan,Seaport,26129
+45,Manhattan,Chinatown,25812
+145,Queens,Long Island City/Hunters Point,24485
+181,Brooklyn,Park Slope,23777
+33,Brooklyn,Brooklyn Heights,23441
+7,Queens,Astoria,23411
+1,EWR,Newark Airport,22950
+116,Manhattan,Hamilton Heights,22636
+255,Brooklyn,Williamsburg (North Side),20909
+112,Brooklyn,Greenpoint,18624
+256,Brooklyn,Williamsburg (South Side),18561
+243,Manhattan,Washington Heights North,18340
+226,Queens,Sunnyside,15863
+25,Brooklyn,Boerum Hill,14693
+152,Manhattan,Manhattanville,13971
+61,Brooklyn,Crown Heights North,13488
+65,Brooklyn,Downtown Brooklyn/MetroTech,12362
+49,Brooklyn,Clinton Hill,12177
+129,Queens,Jackson Heights,12036
+223,Queens,Steinway,11834
+95,Queens,Forest Hills,11576
+66,Brooklyn,DUMBO/Vinegar Hill,11491
+97,Brooklyn,Fort Greene,11358
+80,Brooklyn,East Williamsburg,10954
+17,Brooklyn,Bedford,9614
+37,Brooklyn,Bushwick South,8935
+216,Queens,South Ozone Park,8849
+179,Queens,Old Astoria,8241
+10,Queens,Baisley Park,8176
+189,Brooklyn,Prospect Heights,8100
+225,Brooklyn,Stuyvesant Heights,7956
+40,Brooklyn,Carroll Gardens,7954
+89,Brooklyn,Flatbush/Ditmas Park,7816
+127,Manhattan,Inwood,7451
+193,Queens,Queensbridge/Ravenswood,7443
+188,Brooklyn,Prospect-Lefferts Gardens,7335
+146,Queens,Long Island City/Queens Plaza,7053
+260,Queens,Woodside,6760
+52,Brooklyn,Cobble Hill,6049
+14,Brooklyn,Bay Ridge,5785
+82,Queens,Elmhurst,5677
+76,Brooklyn,East New York,5579
+92,Queens,Flushing,5548
+36,Brooklyn,Bushwick North,5527
+130,Queens,Jamaica,5469
+168,Bronx,Mott Haven/Port Morris,5448
+202,Manhattan,Roosevelt Island,5426
+198,Queens,Ridgewood,4943
+12,Manhattan,Battery Park,4828
+70,Queens,East Elmhurst,4827
+39,Brooklyn,Canarsie,4273
+228,Brooklyn,Sunset Park West,4233
+62,Brooklyn,Crown Heights South,4206
+219,Queens,Springfield Gardens South,4005
+197,Queens,Richmond Hill,3956
+217,Brooklyn,South Williamsburg,3835
+257,Brooklyn,Windsor Terrace,3738
+220,Bronx,Spuyten Duyvil/Kingsbridge,3570
+28,Queens,Briarwood/Jamaica Hills,3397
+157,Queens,Maspeth,3254
+196,Queens,Rego Park,3212
+134,Queens,Kew Gardens,3151
+205,Queens,Saint Albans,3151
+69,Bronx,East Concourse/Concourse Village,3103
+200,Bronx,Riverdale/North Riverdale/Fieldston,3095
+26,Brooklyn,Borough Park,3017
+215,Queens,South Jamaica,2948
+93,Queens,Flushing Meadows-Corona Park,2927
+72,Brooklyn,East Flatbush/Remsen Village,2902
+195,Brooklyn,Red Hook,2902
+91,Brooklyn,Flatlands,2873
+160,Queens,Middle Village,2864
+106,Brooklyn,Gowanus,2809
+35,Brooklyn,Brownsville,2778
+165,Brooklyn,Midwood,2717
+177,Brooklyn,Ocean Hill,2701
+56,Queens,Corona,2605
+135,Queens,Kew Gardens Hills,2580
+133,Brooklyn,Kensington,2470
+247,Bronx,West Concourse,2461
+71,Brooklyn,East Flatbush/Farragut,2449
+218,Queens,Springfield Gardens North,2413
+83,Queens,Elmhurst/Maspeth,2412
+191,Queens,Queens Village,2349
+155,Brooklyn,Marine Park/Mill Basin,2346
+159,Bronx,Melrose South,2325
+258,Queens,Woodhaven,2265
+124,Queens,Howard Beach,2122
+121,Queens,Hillcrest/Pomonok,2071
+54,Brooklyn,Columbia Street,2063
+131,Queens,Jamaica Estates,1999
+203,Queens,Rosedale,1924
+38,Queens,Cambria Heights,1885
+123,Brooklyn,Homecrest,1882
+213,Bronx,Soundview/Castle Hill,1860
+51,Bronx,Co-Op City,1835
+85,Brooklyn,Erasmus,1821
+63,Brooklyn,Cypress Hills,1810
+86,Queens,Far Rockaway,1762
+139,Queens,Laurelton,1753
+173,Queens,North Corona,1735
+210,Brooklyn,Sheepshead Bay,1703
+252,Queens,Whitestone,1693
+55,Brooklyn,Coney Island,1669
+102,Queens,Glendale,1668
+171,Queens,Murray Hill-Queens,1657
+227,Brooklyn,Sunset Park East,1597
+242,Bronx,Van Nest/Morris Park,1581
+169,Bronx,Mount Hope,1566
+254,Bronx,Williamsbridge/Olinville,1539
+16,Queens,Bayside,1520
+119,Bronx,Highbridge,1503
+235,Bronx,University Heights/Morris Heights,1443
+241,Bronx,Van Cortlandt Village,1434
+22,Brooklyn,Bensonhurst West,1428
+149,Brooklyn,Madison,1427
+167,Bronx,Morrisania/Melrose,1425
+208,Bronx,Schuylerville/Edgewater Park,1389
+29,Brooklyn,Brighton Beach,1359
+77,Brooklyn,East New York/Pennsylvania Avenue,1337
+174,Bronx,Norwood,1307
+98,Queens,Fresh Meadows,1264
+18,Bronx,Bedford Park,1257
+182,Bronx,Parkchester,1250
+117,Queens,Hammels/Arverne,1247
+222,Brooklyn,Starrett City,1226
+19,Queens,Bellerose,1221
+67,Brooklyn,Dyker Heights,1190
+180,Queens,Ozone Park,1183
+53,Queens,College Point,1180
+78,Bronx,East Tremont,1152
+64,Queens,Douglaston,1142
+136,Bronx,Kingsbridge Heights,1127
+15,Queens,Bay Terrace/Fort Totten,1124
+190,Brooklyn,Prospect Park,1114
+185,Bronx,Pelham Parkway,1108
+20,Bronx,Belmont,1101
+47,Bronx,Claremont/Bathgate,1082
+21,Brooklyn,Bensonhurst East,1080
+34,Brooklyn,Brooklyn Navy Yard,1075
+259,Bronx,Woodlawn/Wakefield,1071
+126,Bronx,Hunts Point,1066
+175,Queens,Oakland Gardens,1012
+201,Queens,Rockaway Park,996
+250,Bronx,Westchester Village/Unionport,913
+212,Bronx,Soundview/Bruckner,909
+178,Brooklyn,Ocean Parkway South,896
+154,Brooklyn,Marine Park/Floyd Bennett Field,885
+192,Queens,Queensboro Hill,868
+9,Queens,Auburndale,854
+32,Bronx,Bronxdale,843
+248,Bronx,West Farms/Bronx River,822
+150,Brooklyn,Manhattan Beach,809
+101,Queens,Glen Oaks,796
+122,Queens,Hollis,789
+147,Bronx,Longwood,785
+81,Bronx,Eastchester,783
+108,Brooklyn,Gravesend,776
+3,Bronx,Allerton/Pelham Gardens,762
+194,Manhattan,Randalls Island,752
+128,Manhattan,Inwood Hill Park,740
+60,Bronx,Crotona Park East,689
+94,Bronx,Fordham South,676
+207,Queens,Saint Michaels Cemetery/Woodside,665
+11,Brooklyn,Bath Beach,645
+73,Queens,East Flushing,573
+120,Manhattan,Highbridge Park,482
+153,Manhattan,Marble Hill,412
+183,Bronx,Pelham Bay,412
+31,Bronx,Bronx Park,398
+96,Queens,Forest Park/Highland Park,283
+240,Bronx,Van Cortlandt Park,276
+58,Bronx,Country Club,221
+46,Bronx,City Island,209
+6,Staten Island,Arrochar/Fort Wadsworth,199
+118,Staten Island,Heartland Village/Todt Hill,186
+23,Staten Island,Bloomfield/Emerson Hill,177
+206,Staten Island,Saint George/New Brighton,173
+27,Queens,Breezy Point/Fort Tilden/Riis Beach,166
+221,Staten Island,Stapleton,161
+57,Queens,Corona,154
+214,Staten Island,South Beach/Dongan Hills,140
+251,Staten Island,Westerleigh,121
+8,Queens,Astoria Park,118
+115,Staten Island,Grymes Hill/Clifton,116
+30,Queens,Broad Channel,111
+253,Queens,Willets Point,106
+245,Staten Island,West Brighton,101
+156,Staten Island,Mariners Harbor,100
+172,Staten Island,New Dorp/Midland Beach,94
+84,Staten Island,Eltingville/Annadale/Prince's Bay,83
+187,Staten Island,Port Richmond,81
+184,Bronx,Pelham Bay Park,77
+109,Staten Island,Great Kills,74
+111,Brooklyn,Green-Wood Cemetery,72
+176,Staten Island,Oakwood,46
+59,Bronx,Crotona Park,45
+204,Staten Island,Rossville/Woodrow,34
+5,Staten Island,Arden Heights,33
+44,Staten Island,Charleston/Tottenville,30
+2,Queens,Jamaica Bay,17
+99,Staten Island,Freshkills Park,3
+105,Manhattan,Governor's Island/Ellis Island/Liberty Island,1

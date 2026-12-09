@@ -1,0 +1,81 @@
+{
+  "trip_files": [
+    {
+      "file": "yellow_tripdata_2024-01.parquet",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-01.parquet",
+      "bytes": 49961641,
+      "sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+      "rows": 2964624,
+      "row_groups": 3,
+      "schema": {
+        "VendorID": "int32",
+        "tpep_pickup_datetime": "timestamp[us]",
+        "tpep_dropoff_datetime": "timestamp[us]",
+        "passenger_count": "int64",
+        "trip_distance": "double",
+        "RatecodeID": "int64",
+        "store_and_fwd_flag": "large_string",
+        "PULocationID": "int32",
+        "DOLocationID": "int32",
+        "payment_type": "int64",
+        "fare_amount": "double",
+        "extra": "double",
+        "mta_tax": "double",
+        "tip_amount": "double",
+        "tolls_amount": "double",
+        "improvement_surcharge": "double",
+        "total_amount": "double",
+        "congestion_surcharge": "double",
+        "Airport_fee": "double"
+      },
+      "missing_by_column": {
+        "VendorID": 0,
+        "tpep_pickup_datetime": 0,
+        "tpep_dropoff_datetime": 0,
+        "passenger_count": 140162,
+        "trip_distance": 0,
+        "RatecodeID": 140162,
+        "store_and_fwd_flag": 140162,
+        "PULocationID": 0,
+        "DOLocationID": 0,
+        "payment_type": 0,
+        "fare_amount": 0,
+        "extra": 0,
+        "mta_tax": 0,
+        "tip_amount": 0,
+        "tolls_amount": 0,
+        "improvement_surcharge": 0,
+        "total_amount": 0,
+        "congestion_surcharge": 140162,
+        "Airport_fee": 140162
+      },
+      "exact_duplicate_excess_rows": 0,
+      "removed_in_order": {
+        "missing_timestamp": 0,
+        "pickup_outside_source_month": 18,
+        "nonpositive_duration": 870
+      },
+      "eligible_rows": 2963736,
+      "flags_on_eligible_rows": {
+        "nonpositive_or_nonfinite_distance": 59613,
+        "negative_missing_or_nonfinite_fare": 37443,
+        "duration_over_180_minutes": 1983,
+        "zero_passengers": 31395,
+        "missing_passengers": 140051
+      }
+    }
+  ],
+  "zone_lookup": {
+    "file": "taxi_zone_lookup.csv",
+    "url": "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv",
+    "rows": 265,
+    "bytes": 12331,
+    "sha256": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "schema": {
+      "LocationID": "int",
+      "Borough": "string",
+      "Zone": "string",
+      "service_zone": "string"
+    }
+  }
+}

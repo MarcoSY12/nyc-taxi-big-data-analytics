@@ -1,0 +1,30 @@
+{
+  "rows_by_disposition": [
+    {
+      "pickup_month": 1,
+      "disposition": "kept",
+      "count": 2963736
+    },
+    {
+      "pickup_month": 1,
+      "disposition": "nonpositive_duration",
+      "count": 870
+    },
+    {
+      "pickup_month": 1,
+      "disposition": "pickup_outside_source_month",
+      "count": 18
+    }
+  ],
+  "flags": {
+    "kept": 2963736,
+    "unmatched_pickup_zone": 0,
+    "unmatched_dropoff_zone": 0,
+    "distance_excluded_from_metric": 59613,
+    "fare_excluded_from_metric": 37443,
+    "duration_over_180_minutes": 1983,
+    "missing_passengers": 140051,
+    "zero_passengers": 31395
+  },
+  "readback_rows": 2963736
+}

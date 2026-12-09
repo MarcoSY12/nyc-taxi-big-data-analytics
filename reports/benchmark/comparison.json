@@ -1,0 +1,78 @@
+[
+  {
+    "months": 1,
+    "rows": 2964624,
+    "compressed_trip_bytes": 49961641,
+    "status": "Outputs matched",
+    "timings": {
+      "pandas": {
+        "startup_seconds": null,
+        "first_pass_seconds": {
+          "load": 0.12355830399997103,
+          "filter": 0.12199025899985827,
+          "group": 0.14574364800000694,
+          "join": 0.5577186800001073
+        },
+        "later_pass_median_seconds": {
+          "filter": 0.1161979455000619,
+          "group": 0.14010506500017073,
+          "join": 0.5552156980000973,
+          "load": 0.07335797100006403
+        }
+      },
+      "spark": {
+        "startup_seconds": 4.7271167399999285,
+        "first_pass_seconds": {
+          "load": 3.0062150530000054,
+          "filter": 0.6902524659999472,
+          "group": 1.1318544159998964,
+          "join": 1.9369141189999937
+        },
+        "later_pass_median_seconds": {
+          "filter": 0.5413922540001295,
+          "group": 0.7015221604999624,
+          "join": 0.8647998640000196,
+          "load": 0.5593819760000542
+        }
+      }
+    }
+  },
+  {
+    "months": 3,
+    "rows": 9554778,
+    "compressed_trip_bytes": 160389205,
+    "status": "Outputs matched",
+    "timings": {
+      "pandas": {
+        "startup_seconds": null,
+        "first_pass_seconds": {
+          "load": 0.42589771799998744,
+          "filter": 0.43587456099999144,
+          "group": 0.5267816719999701,
+          "join": 1.986338465000017
+        },
+        "later_pass_median_seconds": {
+          "filter": 0.3352656905000231,
+          "group": 0.5016760185000066,
+          "join": 1.7430978305000053,
+          "load": 0.2896506380000119
+        }
+      },
+      "spark": {
+        "startup_seconds": 4.437766815000032,
+        "first_pass_seconds": {
+          "load": 4.806301456000028,
+          "filter": 1.3797218470001553,
+          "group": 2.0669594739999866,
+          "join": 3.3314835210001092
+        },
+        "later_pass_median_seconds": {
+          "filter": 0.990602521000028,
+          "group": 1.6107552169999053,
+          "join": 1.8715637835000507,
+          "load": 1.245861391500057
+        }
+      }
+    }
+  }
+]
